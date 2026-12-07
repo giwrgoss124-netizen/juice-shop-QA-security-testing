@@ -6,7 +6,7 @@
 
 Department of Computer Engineering, University of West Attica (ΠΑΔΑ)
 Author: Georgios Skouloufianakis
-Supervisor: Anargyros Tsadimas
+· Supervisor: Anargyros Tsadimas
 
 ## Overview
 A framework for automated quality and security testing of web applications, integrated into a CI/CD pipeline, using [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) as the target application.
