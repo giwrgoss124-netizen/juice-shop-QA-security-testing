@@ -7,4 +7,12 @@ export class SearchResultsPage {
   product(name) {
     return this.page.getByText(name, { exact: true });
   }
+
+  async addToBasket(name) {
+   await this.page
+    .locator('mat-card')
+    .filter({ hasText: name })
+    .getByRole('button', { name: 'Add to Basket' })
+    .click();
+  }
 }
