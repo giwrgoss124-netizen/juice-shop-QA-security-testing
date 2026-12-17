@@ -1,6 +1,7 @@
 export class BasketPage {
   constructor(page) {
     this.page = page;
+    this.checkoutButton = page.getByRole('button', { name: 'Checkout' });
   }
 
   async goto() {
@@ -13,5 +14,9 @@ export class BasketPage {
 
   async removeItem(name) {
     await this.item(name).getByRole('button').last().click();
+  }
+
+  async checkout() {
+    await this.checkoutButton.click();
   }
 }
