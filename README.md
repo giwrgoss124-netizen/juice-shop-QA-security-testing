@@ -2,6 +2,8 @@
 
 # Automated Quality and Security Testing of Web Applications in a CI/CD Pipeline
 
+![E2E Tests](https://github.com/giwrgoss124-netizen/juice-shop-QA-security-testing/actions/workflows/e2e.yml/badge.svg)
+
 **Αυτοματοποιημένος Έλεγχος Ποιότητας και Ασφάλειας Διαδικτυακών Εφαρμογών σε CI/CD Pipeline**
 
 Department of Computer Engineering, University of West Attica (ΠΑΔΑ)
@@ -20,8 +22,8 @@ A framework for automated quality and security testing of web applications, inte
 ## Status
 - [x] Juice Shop running in Docker
 - [x] Playwright project with Page Object Model
-- [ ] E2E test scenarios
-- [ ] CI/CD pipeline (GitHub Actions)
+- [x] E2E test scenarios
+- [x] CI/CD pipeline (GitHub Actions) – E2E stage
 - [ ] DAST with OWASP ZAP
 - [ ] Deployment & runtime security
 - [ ] Evaluation
